@@ -1,0 +1,30 @@
+docs/source/user_guide/configuration/additional_config.md
+  h_b2100fe456721d 490-491,520-523
+tests/ut/model_loader/rfork/test_engram_local_loading.py
+  h_b2100fe456721d 45
+tests/ut/models/test_engram_node_shared.py
+  h_b2100fe456721d 12,117-201,265-270
+tests/ut/models/test_engram_unified_dispatch.py
+  h_b2100fe456721d 12-13,205-238
+tests/ut/worker/test_model_runner_v2.py
+  h_b2100fe456721d 27,3263-3330
+vllm_ascend/engram_node_shared.py
+  h_b2100fe456721d 16,34,326-363,381-387,600-603
+vllm_ascend/models/deepseek_v41/engram/embedding.py
+  h_b2100fe456721d 37,271-275
+vllm_ascend/models/deepseek_v41/model.py
+  h_b2100fe456721d 2322,2461-2466
+vllm_ascend/worker/v2/model_runner.py
+  h_b2100fe456721d 64,390-397
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "a4ca7891f5517293c4706659ad1ed4f9d8fe2152",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
