@@ -1,0 +1,32 @@
+tests/ut/attention/test_dsa_v1.py
+  h_b2100fe456721d 233,2778-2782,2864
+tests/ut/attention/test_dsa_v41.py
+  h_b2100fe456721d 15,42,76-79
+tests/ut/core/test_utils.py
+  h_b2100fe456721d 35-53,1048,1071,1091-1095
+tests/ut/models/test_engram_fixed_slots.py
+  h_b2100fe456721d 18,58,60-61,65,70-72,89-90
+tests/ut/ops/test_vocab_parallel_embedding.py
+  h_b2100fe456721d 358-360
+vllm_ascend/attention/dsa_v1.py
+  h_b2100fe456721d 2320-2324,2338,2391,2477
+vllm_ascend/attention/dsa_v41.py
+  h_b2100fe456721d 951
+vllm_ascend/models/deepseek_v41/engram/parallel.py
+  h_b2100fe456721d 48
+vllm_ascend/ops/vocab_parallel_embedding.py
+  h_b2100fe456721d 232,234-235
+vllm_ascend/utils.py
+  h_b2100fe456721d 1541-1542,1628
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "fefec4558f7ed21b60a9e8349933d1594613d2f8",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
