@@ -1,0 +1,14 @@
+tests/ut/worker/test_worker_inheritance.py
+  h_b2100fe456721d 275,347-348,356
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "34b37d1063ddcf5822cc393066945decbc514303",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
