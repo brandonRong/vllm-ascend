@@ -1,0 +1,22 @@
+tests/ut/_310p/fused_moe/test_shared_fused_moe_310.py
+  h_b2100fe456721d 79,88,92,94,112-113,118
+tests/ut/model_executor/test_routed_experts_capture.py
+  h_b2100fe456721d 70
+vllm_ascend/_310p/fused_moe/fused_moe.py
+  h_b2100fe456721d 19,25,29,201-207
+vllm_ascend/ops/fused_moe/fused_moe.py
+  h_b2100fe456721d 43,209
+vllm_ascend/ops/fused_moe/moe_comm_method.py
+  h_b2100fe456721d 95,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "2c06d067dc0060d3db9aa02750ebc87d74e5e23b",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
