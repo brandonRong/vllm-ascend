@@ -1,0 +1,18 @@
+docs/source/user_guide/configuration/additional_config.md
+  h_b2100fe456721d 154-156,529-541,550-554,563
+tests/ut/models/test_engram_node_shared.py
+  h_b2100fe456721d 57-58,73-78,82-92,115,125,146,153
+vllm_ascend/engram_node_shared.py
+  h_b2100fe456721d 30-31,88,91,107,184-191,194-195,210-211,214,218-219,223,225,640-645,648-649,659-662,668,677-680,682,690,692,696-697,702,704-705
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "7d54411b8474dc48012999a281c6b68e6f17104c",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
