@@ -1,0 +1,20 @@
+tests/ut/core/test_utils.py
+  h_b2100fe456721d 888,892,904-905
+tests/ut/models/test_engram_fixed_slots.py
+  h_b2100fe456721d 72-73
+tests/ut/ops/test_token_dispatcher.py
+  h_b2100fe456721d 24,30-31,220-222,225-229,231,233-235,237,267,278,293-295,297,301
+tests/ut/platform/test_platform.py
+  h_b2100fe456721d 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "0cf862d93ae4e1d04057a998e0dead4ba22c6abb",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
