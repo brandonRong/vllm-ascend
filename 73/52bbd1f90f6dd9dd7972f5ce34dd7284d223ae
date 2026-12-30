@@ -1,0 +1,44 @@
+tests/ut/distributed/expert_transfer/test_v2_hooks.py
+  h_b2100fe456721d 16,90
+tests/ut/model_loader/rfork/test_engram_local_loading.py
+  h_b2100fe456721d 50
+tests/ut/models/test_engram_node_shared.py
+  h_b2100fe456721d 177-181,385-387,392
+tests/ut/models/test_engram_shared_pool.py
+  h_b2100fe456721d 444-445,673,747
+tests/ut/models/test_engram_unified_dispatch.py
+  h_b2100fe456721d 196-203,205,207-216,219,233,237,306-308
+vllm_ascend/ascend_config.py
+  h_b2100fe456721d 698-701,703-704,709,1093
+vllm_ascend/engram_node_shared.py
+  h_b2100fe456721d 19,26,90-96,126-145,157-169,173,180-181,184,200,287,298,371-380,395,446-463,476,557-558,561-562,564-587,591,596,601-602,608-615,644,652-655,709-710,713-714,722
+vllm_ascend/models/deepseek_v41/dspark.py
+  h_b2100fe456721d 37,471-472
+vllm_ascend/models/deepseek_v41/engram/embedding.py
+  h_b2100fe456721d 40,122-125,148-161,163-164,304-307,339,492,499-500,523,594-595,605,612,653,715,758,957-970
+vllm_ascend/models/deepseek_v41/engram/npu.py
+  h_b2100fe456721d 25,527-529,539,541,543,551,569,573-574,582
+vllm_ascend/models/deepseek_v41/engram/shared_pool.py
+  h_b2100fe456721d 53,57,64-70
+vllm_ascend/models/deepseek_v41/model.py
+  h_b2100fe456721d 151,163,1610-1612,1669-1670,1677-1678,1680-1685,1736-1738,2745,2898-2901
+vllm_ascend/models/deepseek_v41/vl_model.py
+  h_b2100fe456721d 35,142
+vllm_ascend/models/host_offload.py
+  h_b2100fe456721d 4
+vllm_ascend/worker/v2/model_runner.py
+  h_b2100fe456721d 67,359
+vllm_ascend/worker/worker.py
+  h_b2100fe456721d 80,1534
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "7352bbd1f90f6dd9dd7972f5ce34dd7284d223ae",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
