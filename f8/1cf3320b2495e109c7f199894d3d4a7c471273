@@ -1,0 +1,22 @@
+tests/e2e/pull_request/two_card/test_engram_node_shared.py
+  h_b2100fe456721d 37-40,61
+tests/ut/models/test_engram_defaults.py
+  h_b2100fe456721d 287-300,303,305-310,327-330
+tests/ut/models/test_engram_node_shared.py
+  h_b2100fe456721d 51-52,62-63,65-75,78-79,83-105,107-120,125,130,190-218,222-230,238,247,250-256,258,260-261,263,265,267-271,278-279,298-311,336-339
+tests/ut/models/test_engram_unified_dispatch.py
+  h_b2100fe456721d 2,16,40,42-43,50,57,147-152,161-246
+vllm_ascend/engram_node_shared.py
+  h_b2100fe456721d 93,96,100,203,207-208,216-219,227-228,259,262-264,267,278,280,282,291,293,300,308-309,312,320,324-327,330-332,338-339,341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "f81cf3320b2495e109c7f199894d3d4a7c471273",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
