@@ -1,0 +1,32 @@
+tests/ut/_310p/fused_moe/test_shared_fused_moe_310.py
+  h_b2100fe456721d 9,11,19,25,79,112-136
+tests/ut/attention/test_dsa_v41.py
+  h_b2100fe456721d 78
+tests/ut/core/test_ascend_forward_context.py
+  h_b2100fe456721d 130-131
+tests/ut/model_executor/test_routed_experts_capture.py
+  h_b2100fe456721d 70
+tests/ut/ops/test_token_dispatcher.py
+  h_b2100fe456721d 279-280,282
+vllm_ascend/_310p/fused_moe/fused_moe.py
+  h_b2100fe456721d 24,159-160
+vllm_ascend/ascend_forward_context.py
+  h_b2100fe456721d 515-516
+vllm_ascend/models/deepseek_v41/decoder_replay_state.py
+  h_b2100fe456721d 553
+vllm_ascend/ops/fused_moe/fused_moe.py
+  h_b2100fe456721d 43,135,210-213
+vllm_ascend/ops/fused_moe/moe_comm_method.py
+  h_b2100fe456721d 56,95-99,114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "200876d5cfab6941dc24d40bc83cf396a23242f0",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
