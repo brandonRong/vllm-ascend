@@ -1,0 +1,56 @@
+tests/ut/attention/test_dsa_v1.py
+  h_b2100fe456721d 230,2783
+tests/ut/core/test_ascend_forward_context.py
+  h_b2100fe456721d 16,96,108,111,113,116,133,135,138,146,148,180,182,529-530,608,667-668,692,700,727,731,743-744
+tests/ut/core/test_utils.py
+  h_b2100fe456721d 39,44,910
+tests/ut/models/test_deepseek_v41_decoder_replay_state.py
+  h_b2100fe456721d 635
+tests/ut/models/test_deepseek_v41_routing_ids.py
+  h_b2100fe456721d 96
+tests/ut/models/test_engram_fixed_slots.py
+  h_b2100fe456721d 21,48-55,81,83-85,88-90,94,115
+tests/ut/ops/test_token_dispatcher.py
+  h_b2100fe456721d 24,28-29,218-276,283,290-293
+tests/ut/ops/test_vocab_parallel_embedding.py
+  h_b2100fe456721d 360
+tests/ut/platform/test_platform.py
+  h_b2100fe456721d 1055,1522
+tests/ut/worker/test_lmhead_mc2_dp_sync.py
+  h_b2100fe456721d 25
+tests/ut/worker/test_model_runner_v2.py
+  h_b2100fe456721d 1480,1569,1651
+tests/ut/worker/v2/test_aclgraph.py
+  h_b2100fe456721d 223
+tests/ut/worker/v2/test_speculator.py
+  h_b2100fe456721d 264
+vllm_ascend/ascend_forward_context.py
+  h_b2100fe456721d 6,257,269,328-342,345,348-353,355,358,361-363,488
+vllm_ascend/models/deepseek_v41/decoder_replay_state.py
+  h_b2100fe456721d 527
+vllm_ascend/models/deepseek_v41/engram/parallel.py
+  h_b2100fe456721d 48
+vllm_ascend/ops/fused_moe/moe_comm_method.py
+  h_b2100fe456721d 612-613
+vllm_ascend/ops/fused_moe/token_dispatcher.py
+  h_b2100fe456721d 134-136
+vllm_ascend/platform.py
+  h_b2100fe456721d 1051
+vllm_ascend/utils.py
+  h_b2100fe456721d 1545
+vllm_ascend/worker/sentinel/npu_worker_sentinel.py
+  h_b2100fe456721d 411
+vllm_ascend/worker/v2/model_runner.py
+  h_b2100fe456721d 67,361,1044
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "06225e1681e98fa90d7e486c3aa5e2b9482fcdcf",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
