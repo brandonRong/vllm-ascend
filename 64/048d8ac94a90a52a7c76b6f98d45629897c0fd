@@ -1,0 +1,20 @@
+release_notes/fragments/25616.yaml
+  h_b2100fe456721d 1-7
+tests/ut/models/test_engram_fixed_slots.py
+  h_b2100fe456721d 23-26,32,37-41,53
+vllm_ascend/models/deepseek_v41/engram/parallel.py
+  h_b2100fe456721d 11,35-36,38-39,41-42
+vllm_ascend/platform.py
+  h_b2100fe456721d 1078-1080
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "64048d8ac94a90a52a7c76b6f98d45629897c0fd",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
