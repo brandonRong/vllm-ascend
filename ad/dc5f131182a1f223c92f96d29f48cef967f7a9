@@ -1,0 +1,74 @@
+tests/ut/_310p/fused_moe/test_shared_fused_moe_310.py
+  h_b2100fe456721d 21,74-85,87-88,90,92-100,102,107-110
+tests/ut/attention/test_dsa_v1.py
+  h_b2100fe456721d 233,2778,2795,2860-2864,2870,2872-2877
+tests/ut/attention/test_dsa_v41.py
+  h_b2100fe456721d 41,51,76-80
+tests/ut/core/test_ascend_forward_context.py
+  h_b2100fe456721d 16-17,97,109,112,114,117,134,136,139,147,149,181,183,530-531,609,668-669,693,701,728,732,744-745
+tests/ut/core/test_utils.py
+  h_b2100fe456721d 800,823,843-844,853,857
+tests/ut/models/test_deepseek_v41_decoder_replay_state.py
+  h_b2100fe456721d 635
+tests/ut/models/test_deepseek_v41_routing_ids.py
+  h_b2100fe456721d 50,96
+tests/ut/models/test_engram_fixed_slots.py
+  h_b2100fe456721d 18,21,24-25,27,35-38,50,58,60-62,66,71-72,89
+tests/ut/ops/test_token_dispatcher.py
+  h_b2100fe456721d 221,228
+tests/ut/ops/test_vocab_parallel_embedding.py
+  h_b2100fe456721d 358,365
+tests/ut/platform/test_platform.py
+  h_b2100fe456721d 1693,1698
+tests/ut/worker/test_lmhead_mc2_dp_sync.py
+  h_b2100fe456721d 25,32
+tests/ut/worker/test_model_runner_v2.py
+  h_b2100fe456721d 1511-1512,1601-1602,1684-1685
+tests/ut/worker/test_worker_v1.py
+  h_b2100fe456721d 31,362-365,400-403,411
+tests/ut/worker/v2/test_aclgraph.py
+  h_b2100fe456721d 198
+tests/ut/worker/v2/test_speculator.py
+  h_b2100fe456721d 265
+vllm_ascend/_310p/fused_moe/fused_moe.py
+  h_b2100fe456721d 24,199
+vllm_ascend/ascend_forward_context.py
+  h_b2100fe456721d 5,256,268-276,335,338-339,342,344,347-359,362-363,488
+vllm_ascend/attention/dsa_v1.py
+  h_b2100fe456721d 2324,2377,2463-2465
+vllm_ascend/attention/dsa_v41.py
+  h_b2100fe456721d 64,981-985
+vllm_ascend/device_allocator/sleep_mem_optimized.py
+  h_b2100fe456721d 223,225,234,237,251,253
+vllm_ascend/models/deepseek_v41/decoder_replay_state.py
+  h_b2100fe456721d 527,553
+vllm_ascend/models/deepseek_v41/engram/parallel.py
+  h_b2100fe456721d 11,36,38,44,46,48-49
+vllm_ascend/ops/fused_moe/moe_comm_method.py
+  h_b2100fe456721d 29,69,86-88,90-92,98,100,102,612-616
+vllm_ascend/ops/fused_moe/token_dispatcher.py
+  h_b2100fe456721d 134
+vllm_ascend/ops/vocab_parallel_embedding.py
+  h_b2100fe456721d 233-234
+vllm_ascend/platform.py
+  h_b2100fe456721d 1068,1076
+vllm_ascend/utils.py
+  h_b2100fe456721d 1546-1552,1555-1600,1627-1630,1684-1686
+vllm_ascend/worker/sentinel/npu_worker_sentinel.py
+  h_b2100fe456721d 425
+vllm_ascend/worker/v2/model_runner.py
+  h_b2100fe456721d 71-72,358,361-362,1059
+vllm_ascend/worker/worker.py
+  h_b2100fe456721d 134,281-284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "addc5f131182a1f223c92f96d29f48cef967f7a9",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
