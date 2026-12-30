@@ -1,0 +1,30 @@
+tests/ut/core/test_ascend_forward_context.py
+  h_b2100fe456721d 3,7,65,111-133
+tests/ut/models/test_deepseek_v41_routing_ids.py
+  h_b2100fe456721d 50
+tests/ut/ops/test_token_dispatcher.py
+  h_b2100fe456721d 24,219-221,228,242-244,252-287,295-303,305-308,311-317,319,321-324
+tests/ut/platform/test_platform.py
+  h_b2100fe456721d 1527-1528
+tests/ut/worker/test_lmhead_mc2_dp_sync.py
+  h_b2100fe456721d 32
+vllm_ascend/ascend_forward_context.py
+  h_b2100fe456721d 5,28-30,335,339,342-349,355-360,362,375
+vllm_ascend/device_allocator/sleep_mem_optimized.py
+  h_b2100fe456721d 252,254,263,266,280,282
+vllm_ascend/ops/fused_moe/moe_comm_method.py
+  h_b2100fe456721d 19,24,31,56,68-75,79-80,82-91,107-110,112-113,115,121,123,125
+vllm_ascend/platform.py
+  h_b2100fe456721d 1043
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "ffbf334da084b8f1524a3be377fb555b1903d256",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
