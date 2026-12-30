@@ -1,0 +1,16 @@
+tests/ut/models/test_engram_node_shared.py
+  h_b2100fe456721d 182
+vllm_ascend/models/deepseek_v41/engram/embedding.py
+  h_b2100fe456721d 514
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "dd9721574c328da4d5dabd7673c87fa7a81aec94",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
