@@ -1,0 +1,22 @@
+tests/ut/attention/test_dsa_v1.py
+  h_b2100fe456721d 2869-2886
+tests/ut/models/test_engram_fixed_slots.py
+  h_b2100fe456721d 4,9,30-45
+tests/ut/platform/test_platform.py
+  h_b2100fe456721d 8,46,657,1051-1069
+vllm_ascend/platform.py
+  h_b2100fe456721d 53,1704-1722,1807-1809
+vllm_ascend/utils.py
+  h_b2100fe456721d 1548-1554
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "511f7d7e3f2671ad3b65e5300c158bc4242c2f6c",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
