@@ -1,0 +1,18 @@
+tests/ut/device/test_engram_node_uva.py
+  h_b2100fe456721d 6-7,14-15,19,21-28,46-87,89-100
+vllm_ascend/engram_node_shared.py
+  h_b2100fe456721d 21,394-397
+vllm_ascend/models/deepseek_v41/engram/npu.py
+  h_b2100fe456721d 37,40,42,409,553,577-584
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "75d5fb76d53327123d9aa8dd8b75c7df5f48adcd",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}

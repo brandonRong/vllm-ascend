@@ -1,0 +1,24 @@
+tests/ut/distributed/expert_transfer/test_v2_hooks.py
+  h_b2100fe456721d 16,81,90,128
+tests/ut/distributed/kv_transfer/kv_p2p/sfa_pd_rd2h/test_dspark_resident_kv.py
+  h_b2100fe456721d 70
+tests/ut/models/test_engram_defaults.py
+  h_b2100fe456721d 367-368,372-373
+tests/ut/worker/test_model_runner_v2.py
+  h_b2100fe456721d 66,3702-3720,3723-3724,3727-3728
+vllm_ascend/ascend_config.py
+  h_b2100fe456721d 47,627,648-653,677-681
+vllm_ascend/worker/v2/model_runner.py
+  h_b2100fe456721d 364,368-371,375-377
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "8254e71b67934e43949ea413a79340315a8b7fd7",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}

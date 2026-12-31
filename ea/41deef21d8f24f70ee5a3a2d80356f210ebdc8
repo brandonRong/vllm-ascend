@@ -1,0 +1,14 @@
+tests/ut/worker/test_model_runner_v2.py
+  h_b2100fe456721d 3699
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "ea41deef21d8f24f70ee5a3a2d80356f210ebdc8",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
