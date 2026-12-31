@@ -1,0 +1,18 @@
+tests/ut/spec_decode/test_dflash_window_device_lens.py
+  h_b2100fe456721d 20,60-62,98-99,103-112,127,167,211,215-217,307,322-323,325
+tests/ut/spec_decode/test_multi_module_mtp_speculator.py
+  h_b2100fe456721d 21,28-33,45,47-58,66,84,93-94,96-107,131,134-136
+tests/ut/worker/v2/test_speculator.py
+  h_b2100fe456721d 899,901-902,904-906,910-911
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "b1011d49fe6c94b5e926c2422921ed0b667f75b5",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
