@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "f1290e5156654eccb971ccfd0b638bbd0455c1e4",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}

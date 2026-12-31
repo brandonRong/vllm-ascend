@@ -27,7 +27,7 @@ tests/ut/models/test_engram_unified_dispatch.py
 tests/ut/models/test_ple_shared_reuse.py
   h_b2100fe456721d 306,374
 tests/ut/worker/test_model_runner_v2.py
-  h_b2100fe456721d 32,66,1547-1572,1633,3690-3733
+  h_b2100fe456721d 32,66,1547-1572,1633,3690-3733,3699
 tests/ut/worker/test_worker_inheritance.py
   h_b2100fe456721d 432-486
 tests/ut/worker/test_worker_weight_checker.py
