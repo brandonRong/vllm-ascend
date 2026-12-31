@@ -1,0 +1,34 @@
+docs/source/user_guide/configuration/additional_config.md
+  h_b2100fe456721d 77,185,189-190
+docs/source/user_guide/feature_guide/shared_engram.md
+  h_b2100fe456721d 10-11,298-339
+tests/ut/models/test_engram_defaults.py
+  h_b2100fe456721d 433-439,441,455,459-462
+tests/ut/models/test_engram_node_shared.py
+  h_b2100fe456721d 12,197-202,205,216-276
+tests/ut/models/test_hy_v4_flash_node_tables.py
+  h_b2100fe456721d 1-300
+vllm_ascend/ascend_config.py
+  h_b2100fe456721d 1097-1106
+vllm_ascend/engram_node_shared.py
+  h_b2100fe456721d 3,28,148,166-205,216-217,219,221,297-299,343,484,488-489,510-511,513,637,655,701,710-711,721,726
+vllm_ascend/models/deepseek_v41/engram/npu.py
+  h_b2100fe456721d 515,536-538,555-597
+vllm_ascend/models/hy_v4_flash/engram.py
+  h_b2100fe456721d 21,34-43,54,143-148,540-576,578-579,632,638-642,697-728,751-752,757-759,779-782,1603-1604
+vllm_ascend/models/hy_v4_flash/model.py
+  h_b2100fe456721d 7,26,37,222,237-257,277-280,306-307,324-332
+vllm_ascend/models/hy_v4_flash/node_tables.py
+  h_b2100fe456721d 1-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "01ca1f9aa6ee3c305a5ffa86b976fae8bc0780ae",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
