@@ -1,0 +1,82 @@
+.github/workflows/configs/estimated_times.yaml
+  h_b2100fe456721d 21
+.github/workflows/configs/nightly_config.yaml
+  h_b2100fe456721d 122-124
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/DeepSeek-V4-Flash.po
+  h_b2100fe456721d 1779,1784
+docs/source/tutorials/models/DeepSeek-V4-Flash.md
+  h_b2100fe456721d 1977
+docs/source/user_guide/feature_guide/speculative_decoding.md
+  h_b2100fe456721d 400-407
+release_notes/fragments/20786.yaml
+  h_b2100fe456721d 1-4
+release_notes/fragments/27622.yaml
+  h_b2100fe456721d 1-4
+tests/SIT/cases/features/kv_pool/test_dsv41_flash_w4a8_a3.py
+  h_b2100fe456721d 3,7,9-13,23-29,33-37,39,45,50-552
+tests/e2e/common/multi_node/external_dp/pool_ab.py
+  h_b2100fe456721d 207-212,1106,1119,1126
+tests/e2e/common/multi_node/external_dp/runtime.py
+  h_b2100fe456721d 343-348
+tests/e2e/common/multi_node/external_dp/utils.py
+  h_b2100fe456721d 6,11,41-49,143-168,188-195,197-209,211-212
+tests/e2e/pull_request/kv_pool_watch.py
+  h_b2100fe456721d 611,632-633,703-705,877,928
+tests/e2e/pull_request/one_card/test_mm_encoder_attention_gqa.py
+  h_b2100fe456721d 2-49,51-116,118-121
+tests/e2e/pull_request/two_card/model_runner_v2/test_qwen3_8_lilicorr.py
+  h_b2100fe456721d 7,12,16,21-29,31,34,45,56-107,116-138,141-181,185,189-204,208-256,258-261,263-276,284-298,301-307,309-335,337-381,383-393,395-396,398-402,404-405,408,416-417,420,428,430
+tests/ut/attention/test_flash_attn.py
+  h_b2100fe456721d 355-356,360
+tests/ut/distributed/kv_transfer/kv_p2p/mooncake/test_base_scheduler.py
+  h_b2100fe456721d 8,347-389
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  h_b2100fe456721d 1623
+tests/ut/models/test_glm5_next_mtp.py
+  h_b2100fe456721d 7,71
+tests/ut/ops/test_mm_encoder_attention.py
+  h_b2100fe456721d 51-53,64,187,192-193,200-202,279,284-285,288,292,305-315
+tests/ut/patch/platform/test_mamba_prefix_admission.py
+  h_b2100fe456721d 8-12,14,22,25-84,112-116,145,147-155,157-281,283-288
+tests/ut/patch/platform/test_patch_speculative_config_dspark.py
+  h_b2100fe456721d 7,192
+tests/ut/patch/platform/test_prefix_cache_cp_patches.py
+  h_b2100fe456721d 1526,1549
+tests/ut/spec_decode/test_dflash2_v2.py
+  h_b2100fe456721d 32,634-644,647,649-706
+tests/ut/worker/test_model_runner_v2.py
+  h_b2100fe456721d 3035,3037
+tests/ut/worker/test_worker_inheritance.py
+  h_b2100fe456721d 324,329,489,499
+vllm_ascend/attention/backend_selector.py
+  h_b2100fe456721d 377,381
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_scheduler.py
+  h_b2100fe456721d 19,473
+vllm_ascend/ops/mm_encoder_attention.py
+  h_b2100fe456721d 110-111,116-117
+vllm_ascend/patch/__init__.py
+  h_b2100fe456721d 314-318,651,661,672,679,721
+vllm_ascend/patch/platform/patch_speculative_config.py
+  h_b2100fe456721d 4,86,188,213
+vllm_ascend/patch/worker/patch_qwen3_5.py
+  h_b2100fe456721d 28
+vllm_ascend/patch/worker/patch_qwen3_dflash.py
+  h_b2100fe456721d 2,24-28
+vllm_ascend/worker/v2/model_runner.py
+  h_b2100fe456721d 1637-1641
+vllm_ascend/worker/v2/spec_decode/lilicorr/speculator.py
+  h_b2100fe456721d 23-47
+vllm_ascend/worker/worker.py
+  h_b2100fe456721d 25,246-252,298-300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "d6dec226f38e24119afe81959ffcee770a83a4fa",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
