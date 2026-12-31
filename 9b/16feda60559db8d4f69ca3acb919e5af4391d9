@@ -1,0 +1,64 @@
+vllm_ascend/models/deepseek_v41/model.py
+  h_b2100fe456721d 100,158,170,1634-1650,1702-1703,1710-1711,1713-1718,1757,1768-1771,2750-2751,2776,2778,2915-2920,2930-2934
+tests/ut/worker/test_worker_weight_checker.py
+  h_b2100fe456721d 7,76
+vllm_ascend/models/deepseek_v41/engram/embedding.py
+  h_b2100fe456721d 19,40-42,52,122-125,146,148-171,232,243-248,301-307,317,324,338-339,345-346,492-525,577-579,594-597,605-606,612-613,653-654,715-718,758,924,957-970
+tests/ut/models/test_engram_shared_pool.py
+  h_b2100fe456721d 278,295,444-445,463,520,673,747,825
+vllm_ascend/models/deepseek_v41/dspark.py
+  h_b2100fe456721d 7,37,41,449-458
+.github/workflows/configs/estimated_times.yaml
+  h_b2100fe456721d 144
+vllm_ascend/worker/worker.py
+  h_b2100fe456721d 84,481,489-495,1365-1373
+vllm_ascend/models/deepseek_v41/engram/npu.py
+  h_b2100fe456721d 15,19,25,34,37,40,42,294-301,303-304,409,512-606
+vllm_ascend/models/deepseek_v41/engram/shared_pool.py
+  h_b2100fe456721d 53,57-58,64-70
+tests/ut/models/test_engram_defaults.py
+  h_b2100fe456721d 287-300,303,305-310,327-330,366-368,372-373,430-460
+vllm_ascend/worker/v2/model_runner.py
+  h_b2100fe456721d 67,365-373,375-377
+docs/source/user_guide/feature_guide/shared_engram.md
+  h_b2100fe456721d 9-11,232-317
+.github/workflows/configs/test_config.yaml
+  h_b2100fe456721d 76,231-233
+tests/ut/worker/test_model_runner_v2.py
+  h_b2100fe456721d 32,66,1547-1572,1633,3690-3733
+tests/ut/device/test_engram_node_uva.py
+  h_b2100fe456721d 1-100
+tests/ut/worker/test_worker_inheritance.py
+  h_b2100fe456721d 628-682
+tests/ut/model_loader/rfork/test_engram_local_loading.py
+  h_b2100fe456721d 39-45,50-51,57,72-75
+vllm_ascend/models/deepseek_v41/vl_model.py
+  h_b2100fe456721d 36,144
+release_notes/fragments/24019.yaml
+  h_b2100fe456721d 1-8
+docs/source/user_guide/configuration/additional_config.md
+  h_b2100fe456721d 77,183-190
+tests/e2e/pull_request/two_card/test_engram_node_shared.py
+  h_b2100fe456721d 1-150
+tests/ut/models/test_ple_shared_reuse.py
+  h_b2100fe456721d 306,374
+vllm_ascend/ascend_config.py
+  h_b2100fe456721d 47,627,648-653,661-664,671-687,699-702,704-705,710,1095-1114
+tests/ut/distributed/expert_transfer/test_v2_hooks.py
+  h_b2100fe456721d 16,81,90,128
+tests/ut/models/test_engram_unified_dispatch.py
+  h_b2100fe456721d 2,4-6,8-9,13-14,16-17,40-41,43-52,54-58,60-76,78-87,89-102,104-130,132-140,142-144,146-366
+tests/ut/distributed/kv_transfer/kv_p2p/sfa_pd_rd2h/test_dspark_resident_kv.py
+  h_b2100fe456721d 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "9b16feda60559db8d4f69ca3acb919e5af4391d9",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
