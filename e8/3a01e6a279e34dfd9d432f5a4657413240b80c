@@ -1,0 +1,20 @@
+.github/workflows/configs/test_config.yaml
+  h_b2100fe456721d 233
+docs/source/user_guide/configuration/additional_config.md
+  h_b2100fe456721d 183-192
+docs/source/user_guide/feature_guide/shared_engram.md
+  h_b2100fe456721d 236-239,259-260,278-284,286-301,315-316
+tests/ut/worker/test_worker_inheritance.py
+  h_b2100fe456721d 627-681
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "e83a01e6a279e34dfd9d432f5a4657413240b80c",
+  "prompts": {},
+  "humans": {
+    "h_b2100fe456721d": {
+      "author": "Brandon Rong <brandonryh@gmail.com>"
+    }
+  }
+}
