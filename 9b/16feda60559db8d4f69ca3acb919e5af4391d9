@@ -21,11 +21,11 @@ tests/ut/models/test_engram_defaults.py
 vllm_ascend/worker/v2/model_runner.py
   h_b2100fe456721d 67,365-373,375-377
 docs/source/user_guide/feature_guide/shared_engram.md
-  h_b2100fe456721d 9-11,232-317
+  h_b2100fe456721d 9-11,232-317,232-234,239-257,260-276,284,301-313,316-317
 .github/workflows/configs/test_config.yaml
-  h_b2100fe456721d 76,231-233
+  h_b2100fe456721d 76,231-233,231-232
 tests/ut/worker/test_model_runner_v2.py
-  h_b2100fe456721d 32,66,1547-1572,1633,3690-3733
+  h_b2100fe456721d 32,66,1547-1572,1633,3690-3733,3699
 tests/ut/device/test_engram_node_uva.py
   h_b2100fe456721d 1-100
 tests/ut/worker/test_worker_inheritance.py
